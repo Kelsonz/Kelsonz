@@ -4,6 +4,7 @@
 
 **现在在做的**
 
+- **[xiaohe-shuangpin](https://github.com/Kelsonz/xiaohe-shuangpin)** — [鹤字](https://kelsonz.github.io/xiaohe-shuangpin/)：按字频从高到低练小鹤双拼，500 字十阶、自定义词频范围、实时键位与速度统计，支持离线保存与手机练习。
 - **[emacs-config](https://github.com/Kelsonz/emacs-config)** — 中文优先的 Emacs 31 工作台：Org + GTD、org-roam、LaTeX 里写中文、双拼与 Evil 状态联动输入法、三套自绘主题。
 - **[dsh-pulse-harness-plugin](https://github.com/Kelsonz/dsh-pulse-harness-plugin)** + **[deepseek-pulse](https://github.com/Kelsonz/deepseek-pulse)** — DeepSeek Harness 的用量面板：网页插件 + macOS 原生菜单栏 App。
 - **[dsh-assets-view](https://github.com/Kelsonz/dsh-assets-view)** — 给对话加一个「产物」页签：筛选、原生分享、隔空投送、Finder 定位。
