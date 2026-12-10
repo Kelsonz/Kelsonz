@@ -7,6 +7,7 @@
 - **[emacs-config](https://github.com/Kelsonz/emacs-config)** — 中文优先的 Emacs 31 工作台：Org + GTD、org-roam、LaTeX 里写中文、双拼与 Evil 状态联动输入法、三套自绘主题。
 - **[dsh-pulse-harness-plugin](https://github.com/Kelsonz/dsh-pulse-harness-plugin)** + **[deepseek-pulse](https://github.com/Kelsonz/deepseek-pulse)** — DeepSeek Harness 的用量面板：网页插件 + macOS 原生菜单栏 App。
 - **[dsh-assets-view](https://github.com/Kelsonz/dsh-assets-view)** — 给对话加一个「产物」页签：筛选、原生分享、隔空投送、Finder 定位。
+- **[pomodoro](https://github.com/Kelsonz/pomodoro)** — macOS 菜单栏番茄钟：⌘Space 唤起，Liquid Glass 面板、热力图与时间统计、硬性休息时段，完成的番茄钟自动写进日历。
 
 **最近在整理**
 
